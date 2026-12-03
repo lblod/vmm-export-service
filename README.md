@@ -48,6 +48,7 @@ typically the gemeente and the OCMW:
 
 ```json
 "bestuur": [{
+  "id": "0207478159",
   "uri": "http://data.lblod.info/id/bestuurseenheden/...",
   "kbo": "0207478159",
   "ovo": "OVO002064",
@@ -58,6 +59,7 @@ typically the gemeente and the OCMW:
 
 | Field | Description |
 | --- | --- |
+| `id` | Deprecated, kept for backward compatibility. Either the KBO or the OVO number, and which one is not guaranteed: it can differ between besturen and even between requests. Use `kbo` or `ovo` instead. |
 | `uri` | URI of the bestuurseenheid. |
 | `kbo` | KBO number (10 digits), when known. |
 | `ovo` | OVO number (`OVO...`), when known. |
