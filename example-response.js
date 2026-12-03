@@ -58,7 +58,9 @@
       "prioritair": false
     },
     "bestuur": [{
-      "id": "7742",
+      "uri": "http://data.lblod.info/id/bestuurseenheden/4b6c3a5c2ccd8a8b7e1f9a3b5b0f3f2c",
+      "kbo": "0207478159",
+      "ovo": "OVO002064",
       "type": "Gemeente en OCMW",
       "grondgebied": "Oostkamp",
       "inwonersaantal": 24384

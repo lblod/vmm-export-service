@@ -43,6 +43,27 @@ Returns a page of annotations.
 }
 ```
 
+Each entry has a `bestuur` array with the besturen that passed the actie,
+typically the gemeente and the OCMW:
+
+```json
+"bestuur": [{
+  "uri": "http://data.lblod.info/id/bestuurseenheden/...",
+  "kbo": "0207478159",
+  "ovo": "OVO002064",
+  "type": "Gemeente",
+  "grondgebied": "Oostkamp"
+}]
+```
+
+| Field | Description |
+| --- | --- |
+| `uri` | URI of the bestuurseenheid. |
+| `kbo` | KBO number (10 digits), when known. |
+| `ovo` | OVO number (`OVO...`), when known. |
+| `type` | Label of the bestuurseenheid's classification. |
+| `grondgebied` | Label of the bestuurseenheid. |
+
 `transacties` is reported as a count and a link rather than inline, since a
 single actie can carry thousands of them:
 
